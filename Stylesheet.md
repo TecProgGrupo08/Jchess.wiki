@@ -66,6 +66,8 @@
 1. Function names must have a verb that describes what it does.
 
 1. Every "if" must have an "else", and "switch" must have a "default", even if it isn't used, in that case just make a comment.
+  Example: //do nothing
+
 
 1. The main flows must be on the "if" and the alternative flows on the "else".
 
