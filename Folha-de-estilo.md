@@ -66,7 +66,7 @@
 1. Funções devem ser verbos do que ela faz.
 
 1. Todo if ter else, switch ter default, e neles mesmo que não utilizados, colocar um comentário. 
-   Escrito: //do nothing
+   Exemplo: //do nothing
 
 1. Todos primeiros fluxos do if, colocar o fluxo certo da aplicação e no else o fluxo alternativo.
 
