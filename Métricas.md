@@ -1,2 +1,2 @@
 # Primeira coleta de métricas:
-![](http://imgur.com/c0Q8eCx)
+![](http://i.imgur.com/c0Q8eCx.png)
